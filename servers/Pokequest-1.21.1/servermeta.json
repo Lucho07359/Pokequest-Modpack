@@ -1,0 +1,16 @@
+
+{
+  "$schema": "file:///C:/Users/msnah/OneDrive/%E3%83%87%E3%82%B9%E3%82%AF%E3%83%88%E3%83%83%E3%83%97/pokequest/Modpack/schemas/ServerMetaSchema.schema.json",
+  "meta": {
+    "version": "1.0.0",
+    "name": "Pokequest",
+    "description": "Explore le monde de Pokequest avec Cobblemon !",
+    "address": "localhost:25565",
+    "mainServer": true,
+    "autoconnect": false
+  },
+  "fabric": {
+    "version": "0.20.1"
+  },
+  "untrackedFiles": []
+}
