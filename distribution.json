@@ -111,7 +111,7 @@
           "type": "FabricMod",
           "artifact": {
             "size": 139966403,
-            "url": "https://github.com/Lucho07359/Pokequest-Modpack/releases/download/modpack-1.0.0/Cobblemon-fabric-1.8.4+1.21.1.jar",
+            "url": "https://raw.githubusercontent.com/Lucho07359/Pokequest-Modpack/main/servers/Pokequest-1.21.1/fabricmods/required/Cobblemon-fabric-1.8.4+1.21.1.jar",
             "MD5": "717372480c2254cddc8b5a031ec4e7fa"
           }
         },
@@ -123,6 +123,26 @@
             "size": 2453994,
             "url": "https://raw.githubusercontent.com/Lucho07359/Pokequest-Modpack/main/servers/Pokequest-1.21.1/fabricmods/required/fabric-api-0.116.19+1.21.1.jar",
             "MD5": "54f138fda83786e654de61c83a96ff8c"
+          }
+        },
+        {
+          "id": "xaero.minimap:xaerominimap:26.6.0@jar",
+          "name": "Xaero's Minimap",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 2234556,
+            "url": "https://raw.githubusercontent.com/Lucho07359/Pokequest-Modpack/main/servers/Pokequest-1.21.1/fabricmods/required/xaerominimap-fabric-1.21.1-26.6.0.jar",
+            "MD5": "19b4a2fa10cf4153c51ff0e1e2c6efe7"
+          }
+        },
+        {
+          "id": "xaero.map:xaeroworldmap:1.47.0@jar",
+          "name": "Xaero's World Map",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1456162,
+            "url": "https://raw.githubusercontent.com/Lucho07359/Pokequest-Modpack/main/servers/Pokequest-1.21.1/fabricmods/required/xaeroworldmap-fabric-1.21.1-1.47.0.jar",
+            "MD5": "eeee9b64152f38396ff52b6dbcc0f38f"
           }
         }
       ]
