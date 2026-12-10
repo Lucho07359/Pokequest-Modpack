@@ -126,6 +126,36 @@
           }
         },
         {
+          "id": "de.keksuccino:fancymenu:3.11.1@jar",
+          "name": "FancyMenu",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 38544780,
+            "url": "https://raw.githubusercontent.com/Lucho07359/Pokequest-Modpack/main/servers/Pokequest-1.21.1/fabricmods/required/fancymenu_fabric_3.11.1_MC_1.21.1.jar",
+            "MD5": "4945a67b931a81a6f61b355cbd763bc8"
+          }
+        },
+        {
+          "id": "de.keksuccino:konkrete:1.9.9@jar",
+          "name": "Konkrete",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 786695,
+            "url": "https://raw.githubusercontent.com/Lucho07359/Pokequest-Modpack/main/servers/Pokequest-1.21.1/fabricmods/required/konkrete_fabric_1.9.9_MC_1.21.jar",
+            "MD5": "287ee9cfc6015f706672fd8c20f5ef9c"
+          }
+        },
+        {
+          "id": "de.keksuccino:melody:1.0.10@jar",
+          "name": "Melody",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 188035,
+            "url": "https://raw.githubusercontent.com/Lucho07359/Pokequest-Modpack/main/servers/Pokequest-1.21.1/fabricmods/required/melody_fabric_1.0.10_MC_1.21.jar",
+            "MD5": "0f1bfbf2dd4fa047a1616fc448f3b856"
+          }
+        },
+        {
           "id": "xaero.minimap:xaerominimap:26.6.0@jar",
           "name": "Xaero's Minimap",
           "type": "FabricMod",
@@ -143,6 +173,501 @@
             "size": 1456162,
             "url": "https://raw.githubusercontent.com/Lucho07359/Pokequest-Modpack/main/servers/Pokequest-1.21.1/fabricmods/required/xaeroworldmap-fabric-1.21.1-1.47.0.jar",
             "MD5": "eeee9b64152f38396ff52b6dbcc0f38f"
+          }
+        },
+        {
+          "id": "button_hover.png",
+          "name": "button_hover.png",
+          "type": "File",
+          "artifact": {
+            "size": 8710,
+            "url": "https://raw.githubusercontent.com/Lucho07359/Pokequest-Modpack/main/servers/Pokequest-1.21.1/files/config/fancymenu/assets/button_hover.png",
+            "MD5": "ea2c52622ca490c3dc2a0e9c4349043a",
+            "path": "config/fancymenu/assets/button_hover.png"
+          }
+        },
+        {
+          "id": "button_inactive.png",
+          "name": "button_inactive.png",
+          "type": "File",
+          "artifact": {
+            "size": 8692,
+            "url": "https://raw.githubusercontent.com/Lucho07359/Pokequest-Modpack/main/servers/Pokequest-1.21.1/files/config/fancymenu/assets/button_inactive.png",
+            "MD5": "cc64f233f1ed18ea7b37ca2e20be78fb",
+            "path": "config/fancymenu/assets/button_inactive.png"
+          }
+        },
+        {
+          "id": "button_normal.png",
+          "name": "button_normal.png",
+          "type": "File",
+          "artifact": {
+            "size": 8733,
+            "url": "https://raw.githubusercontent.com/Lucho07359/Pokequest-Modpack/main/servers/Pokequest-1.21.1/files/config/fancymenu/assets/button_normal.png",
+            "MD5": "b9e7e70766779d13d410d5abddb99e9a",
+            "path": "config/fancymenu/assets/button_normal.png"
+          }
+        },
+        {
+          "id": "pokequest.png",
+          "name": "pokequest.png",
+          "type": "File",
+          "artifact": {
+            "size": 934838,
+            "url": "https://raw.githubusercontent.com/Lucho07359/Pokequest-Modpack/main/servers/Pokequest-1.21.1/files/config/fancymenu/assets/pokequest.png",
+            "MD5": "5ba3cf653ca66fe114c1df4f776824a4",
+            "path": "config/fancymenu/assets/pokequest.png"
+          }
+        },
+        {
+          "id": "pokequestname.png",
+          "name": "pokequestname.png",
+          "type": "File",
+          "artifact": {
+            "size": 1411090,
+            "url": "https://raw.githubusercontent.com/Lucho07359/Pokequest-Modpack/main/servers/Pokequest-1.21.1/files/config/fancymenu/assets/pokequestname.png",
+            "MD5": "4e8fa7e290a484aea7a323af155b7191",
+            "path": "config/fancymenu/assets/pokequestname.png"
+          }
+        },
+        {
+          "id": "pokequest_main_theme.ogg",
+          "name": "pokequest_main_theme.ogg",
+          "type": "File",
+          "artifact": {
+            "size": 2064009,
+            "url": "https://raw.githubusercontent.com/Lucho07359/Pokequest-Modpack/main/servers/Pokequest-1.21.1/files/config/fancymenu/assets/pokequest_main_theme.ogg",
+            "MD5": "d25d6acbb67593e7b1dc0d8345ba16dc",
+            "path": "config/fancymenu/assets/pokequest_main_theme.ogg"
+          }
+        },
+        {
+          "id": "slider_background.png",
+          "name": "slider_background.png",
+          "type": "File",
+          "artifact": {
+            "size": 7378,
+            "url": "https://raw.githubusercontent.com/Lucho07359/Pokequest-Modpack/main/servers/Pokequest-1.21.1/files/config/fancymenu/assets/slider_background.png",
+            "MD5": "7285b690465d2902e9c389678ad01ef2",
+            "path": "config/fancymenu/assets/slider_background.png"
+          }
+        },
+        {
+          "id": "slider_handle_hover.png",
+          "name": "slider_handle_hover.png",
+          "type": "File",
+          "artifact": {
+            "size": 6615,
+            "url": "https://raw.githubusercontent.com/Lucho07359/Pokequest-Modpack/main/servers/Pokequest-1.21.1/files/config/fancymenu/assets/slider_handle_hover.png",
+            "MD5": "af7343ae8ba169ab6d6e4a93f7eaa13f",
+            "path": "config/fancymenu/assets/slider_handle_hover.png"
+          }
+        },
+        {
+          "id": "slider_handle_inactive.png",
+          "name": "slider_handle_inactive.png",
+          "type": "File",
+          "artifact": {
+            "size": 6561,
+            "url": "https://raw.githubusercontent.com/Lucho07359/Pokequest-Modpack/main/servers/Pokequest-1.21.1/files/config/fancymenu/assets/slider_handle_inactive.png",
+            "MD5": "7a23d2efa9ab25ae2dbb62dcaaeec27f",
+            "path": "config/fancymenu/assets/slider_handle_inactive.png"
+          }
+        },
+        {
+          "id": "slider_handle_normal.png",
+          "name": "slider_handle_normal.png",
+          "type": "File",
+          "artifact": {
+            "size": 6543,
+            "url": "https://raw.githubusercontent.com/Lucho07359/Pokequest-Modpack/main/servers/Pokequest-1.21.1/files/config/fancymenu/assets/slider_handle_normal.png",
+            "MD5": "fb33195d3d0d54c825585f922c6fa43a",
+            "path": "config/fancymenu/assets/slider_handle_normal.png"
+          }
+        },
+        {
+          "id": "audio_element_controller_metas.json",
+          "name": "audio_element_controller_metas.json",
+          "type": "File",
+          "artifact": {
+            "size": 216,
+            "url": "https://raw.githubusercontent.com/Lucho07359/Pokequest-Modpack/main/servers/Pokequest-1.21.1/files/config/fancymenu/audio_element_controller_metas.json",
+            "MD5": "f2ca43a8a68688d4c5bff29dd007239f",
+            "path": "config/fancymenu/audio_element_controller_metas.json"
+          }
+        },
+        {
+          "id": "customizablemenus.txt",
+          "name": "customizablemenus.txt",
+          "type": "File",
+          "artifact": {
+            "size": 698,
+            "url": "https://raw.githubusercontent.com/Lucho07359/Pokequest-Modpack/main/servers/Pokequest-1.21.1/files/config/fancymenu/customizablemenus.txt",
+            "MD5": "7aaee713b41183de6554894219fe8ecf",
+            "path": "config/fancymenu/customizablemenus.txt"
+          }
+        },
+        {
+          "id": "connect_screen_layout.txt",
+          "name": "connect_screen_layout.txt",
+          "type": "File",
+          "artifact": {
+            "size": 23146,
+            "url": "https://raw.githubusercontent.com/Lucho07359/Pokequest-Modpack/main/servers/Pokequest-1.21.1/files/config/fancymenu/customization/connect_screen_layout.txt",
+            "MD5": "49fe8c7498c0c002db517508b095de2c",
+            "path": "config/fancymenu/customization/connect_screen_layout.txt"
+          }
+        },
+        {
+          "id": "create_world_screen_layout.txt",
+          "name": "create_world_screen_layout.txt",
+          "type": "File",
+          "artifact": {
+            "size": 38065,
+            "url": "https://raw.githubusercontent.com/Lucho07359/Pokequest-Modpack/main/servers/Pokequest-1.21.1/files/config/fancymenu/customization/create_world_screen_layout.txt",
+            "MD5": "2b5ebc9b69f1a06a46f0c2827292b45c",
+            "path": "config/fancymenu/customization/create_world_screen_layout.txt"
+          }
+        },
+        {
+          "id": "direct_join_server_screen_layout.txt",
+          "name": "direct_join_server_screen_layout.txt",
+          "type": "File",
+          "artifact": {
+            "size": 23159,
+            "url": "https://raw.githubusercontent.com/Lucho07359/Pokequest-Modpack/main/servers/Pokequest-1.21.1/files/config/fancymenu/customization/direct_join_server_screen_layout.txt",
+            "MD5": "89a228b6050eff84018653bdb5a0f5e3",
+            "path": "config/fancymenu/customization/direct_join_server_screen_layout.txt"
+          }
+        },
+        {
+          "id": "disconnected_screen_layout.txt",
+          "name": "disconnected_screen_layout.txt",
+          "type": "File",
+          "artifact": {
+            "size": 26154,
+            "url": "https://raw.githubusercontent.com/Lucho07359/Pokequest-Modpack/main/servers/Pokequest-1.21.1/files/config/fancymenu/customization/disconnected_screen_layout.txt",
+            "MD5": "e33e16c5269f799a9f803ac1ec652e17",
+            "path": "config/fancymenu/customization/disconnected_screen_layout.txt"
+          }
+        },
+        {
+          "id": "edit_server_screen_layout.txt",
+          "name": "edit_server_screen_layout.txt",
+          "type": "File",
+          "artifact": {
+            "size": 26125,
+            "url": "https://raw.githubusercontent.com/Lucho07359/Pokequest-Modpack/main/servers/Pokequest-1.21.1/files/config/fancymenu/customization/edit_server_screen_layout.txt",
+            "MD5": "d9f87a56f91e0957f0aad581864ce871",
+            "path": "config/fancymenu/customization/edit_server_screen_layout.txt"
+          }
+        },
+        {
+          "id": "generic_dirt_message_screen_layout.txt",
+          "name": "generic_dirt_message_screen_layout.txt",
+          "type": "File",
+          "artifact": {
+            "size": 20188,
+            "url": "https://raw.githubusercontent.com/Lucho07359/Pokequest-Modpack/main/servers/Pokequest-1.21.1/files/config/fancymenu/customization/generic_dirt_message_screen_layout.txt",
+            "MD5": "ba51b42b8ca173af8f45074118b92dd2",
+            "path": "config/fancymenu/customization/generic_dirt_message_screen_layout.txt"
+          }
+        },
+        {
+          "id": "join_multiplayer_screen_layout.txt",
+          "name": "join_multiplayer_screen_layout.txt",
+          "type": "File",
+          "artifact": {
+            "size": 38016,
+            "url": "https://raw.githubusercontent.com/Lucho07359/Pokequest-Modpack/main/servers/Pokequest-1.21.1/files/config/fancymenu/customization/join_multiplayer_screen_layout.txt",
+            "MD5": "7ceb10847374d908253ea29a295993a8",
+            "path": "config/fancymenu/customization/join_multiplayer_screen_layout.txt"
+          }
+        },
+        {
+          "id": "level_loading_screen_layout.txt",
+          "name": "level_loading_screen_layout.txt",
+          "type": "File",
+          "artifact": {
+            "size": 23166,
+            "url": "https://raw.githubusercontent.com/Lucho07359/Pokequest-Modpack/main/servers/Pokequest-1.21.1/files/config/fancymenu/customization/level_loading_screen_layout.txt",
+            "MD5": "ea8c9fbf95af366479da9d55ec4e2e99",
+            "path": "config/fancymenu/customization/level_loading_screen_layout.txt"
+          }
+        },
+        {
+          "id": "options_screen_layout.txt",
+          "name": "options_screen_layout.txt",
+          "type": "File",
+          "artifact": {
+            "size": 59220,
+            "url": "https://raw.githubusercontent.com/Lucho07359/Pokequest-Modpack/main/servers/Pokequest-1.21.1/files/config/fancymenu/customization/options_screen_layout.txt",
+            "MD5": "b08fdc4c469e3aad6c5bcf1a2bf42503",
+            "path": "config/fancymenu/customization/options_screen_layout.txt"
+          }
+        },
+        {
+          "id": "progress_screen_layout.txt",
+          "name": "progress_screen_layout.txt",
+          "type": "File",
+          "artifact": {
+            "size": 23142,
+            "url": "https://raw.githubusercontent.com/Lucho07359/Pokequest-Modpack/main/servers/Pokequest-1.21.1/files/config/fancymenu/customization/progress_screen_layout.txt",
+            "MD5": "1bee703c9de49b229f218715d16af0f1",
+            "path": "config/fancymenu/customization/progress_screen_layout.txt"
+          }
+        },
+        {
+          "id": "receiving_level_screen_layout.txt",
+          "name": "receiving_level_screen_layout.txt",
+          "type": "File",
+          "artifact": {
+            "size": 20194,
+            "url": "https://raw.githubusercontent.com/Lucho07359/Pokequest-Modpack/main/servers/Pokequest-1.21.1/files/config/fancymenu/customization/receiving_level_screen_layout.txt",
+            "MD5": "1f13e476c0a27ef48867095d45992f93",
+            "path": "config/fancymenu/customization/receiving_level_screen_layout.txt"
+          }
+        },
+        {
+          "id": "select_world_screen_layout.txt",
+          "name": "select_world_screen_layout.txt",
+          "type": "File",
+          "artifact": {
+            "size": 35039,
+            "url": "https://raw.githubusercontent.com/Lucho07359/Pokequest-Modpack/main/servers/Pokequest-1.21.1/files/config/fancymenu/customization/select_world_screen_layout.txt",
+            "MD5": "59aee09b1604490e89c9c24eb72c3609",
+            "path": "config/fancymenu/customization/select_world_screen_layout.txt"
+          }
+        },
+        {
+          "id": "title_screen_layout.txt",
+          "name": "title_screen_layout.txt",
+          "type": "File",
+          "artifact": {
+            "size": 68919,
+            "url": "https://raw.githubusercontent.com/Lucho07359/Pokequest-Modpack/main/servers/Pokequest-1.21.1/files/config/fancymenu/customization/title_screen_layout.txt",
+            "MD5": "d9de6c85b38f4e808cfb1debbbde59a3",
+            "path": "config/fancymenu/customization/title_screen_layout.txt"
+          }
+        },
+        {
+          "id": "universal_layout.txt",
+          "name": "universal_layout.txt",
+          "type": "File",
+          "artifact": {
+            "size": 19098,
+            "url": "https://raw.githubusercontent.com/Lucho07359/Pokequest-Modpack/main/servers/Pokequest-1.21.1/files/config/fancymenu/customization/universal_layout.txt",
+            "MD5": "603c7c07366055c7881d79a0897d5823",
+            "path": "config/fancymenu/customization/universal_layout.txt"
+          }
+        },
+        {
+          "id": "custom_gui_screens.txt",
+          "name": "custom_gui_screens.txt",
+          "type": "File",
+          "artifact": {
+            "size": 51,
+            "url": "https://raw.githubusercontent.com/Lucho07359/Pokequest-Modpack/main/servers/Pokequest-1.21.1/files/config/fancymenu/custom_gui_screens.txt",
+            "MD5": "106e52948415f0879c53304f50783b28",
+            "path": "config/fancymenu/custom_gui_screens.txt"
+          }
+        },
+        {
+          "id": "pokequest.png",
+          "name": "pokequest.png",
+          "type": "File",
+          "artifact": {
+            "size": 934838,
+            "url": "https://raw.githubusercontent.com/Lucho07359/Pokequest-Modpack/main/servers/Pokequest-1.21.1/files/config/fancymenu/image/pokequest.png",
+            "MD5": "5ba3cf653ca66fe114c1df4f776824a4",
+            "path": "config/fancymenu/image/pokequest.png"
+          }
+        },
+        {
+          "id": "element_layer_control.lewidget",
+          "name": "element_layer_control.lewidget",
+          "type": "File",
+          "artifact": {
+            "size": 197,
+            "url": "https://raw.githubusercontent.com/Lucho07359/Pokequest-Modpack/main/servers/Pokequest-1.21.1/files/config/fancymenu/layout_editor/widgets/element_layer_control.lewidget",
+            "MD5": "70546b71ee503f0bf790bfbd1a1b8c2d",
+            "path": "config/fancymenu/layout_editor/widgets/element_layer_control.lewidget"
+          }
+        },
+        {
+          "id": "legacy_checklist.txt",
+          "name": "legacy_checklist.txt",
+          "type": "File",
+          "artifact": {
+            "size": 42,
+            "url": "https://raw.githubusercontent.com/Lucho07359/Pokequest-Modpack/main/servers/Pokequest-1.21.1/files/config/fancymenu/legacy_checklist.txt",
+            "MD5": "bc03e01c4f1bf1e24e9b86591baa512b",
+            "path": "config/fancymenu/legacy_checklist.txt"
+          }
+        },
+        {
+          "id": "pokequest_main_theme.mid",
+          "name": "pokequest_main_theme.mid",
+          "type": "File",
+          "artifact": {
+            "size": 8906,
+            "url": "https://raw.githubusercontent.com/Lucho07359/Pokequest-Modpack/main/servers/Pokequest-1.21.1/files/config/fancymenu/music/pokequest_main_theme.mid",
+            "MD5": "bf65fd49599543a2c3fbb44de8a987ba",
+            "path": "config/fancymenu/music/pokequest_main_theme.mid"
+          }
+        },
+        {
+          "id": "pokequest_main_theme.ogg",
+          "name": "pokequest_main_theme.ogg",
+          "type": "File",
+          "artifact": {
+            "size": 2064009,
+            "url": "https://raw.githubusercontent.com/Lucho07359/Pokequest-Modpack/main/servers/Pokequest-1.21.1/files/config/fancymenu/music/pokequest_main_theme.ogg",
+            "MD5": "d25d6acbb67593e7b1dc0d8345ba16dc",
+            "path": "config/fancymenu/music/pokequest_main_theme.ogg"
+          }
+        },
+        {
+          "id": "pokequest_main_theme.wav",
+          "name": "pokequest_main_theme.wav",
+          "type": "File",
+          "artifact": {
+            "size": 18412766,
+            "url": "https://raw.githubusercontent.com/Lucho07359/Pokequest-Modpack/main/servers/Pokequest-1.21.1/files/config/fancymenu/music/pokequest_main_theme.wav",
+            "MD5": "1c9c84ada906ab565155a8197dd7a59f",
+            "path": "config/fancymenu/music/pokequest_main_theme.wav"
+          }
+        },
+        {
+          "id": "pokequest_theme_generator.py",
+          "name": "pokequest_theme_generator.py",
+          "type": "File",
+          "artifact": {
+            "size": 15244,
+            "url": "https://raw.githubusercontent.com/Lucho07359/Pokequest-Modpack/main/servers/Pokequest-1.21.1/files/config/fancymenu/music/pokequest_theme_generator.py",
+            "MD5": "2026c8a99fdcc13a3f283023f30dc48b",
+            "path": "config/fancymenu/music/pokequest_theme_generator.py"
+          }
+        },
+        {
+          "id": "options.txt",
+          "name": "options.txt",
+          "type": "File",
+          "artifact": {
+            "size": 5219,
+            "url": "https://raw.githubusercontent.com/Lucho07359/Pokequest-Modpack/main/servers/Pokequest-1.21.1/files/config/fancymenu/options.txt",
+            "MD5": "b1e46745a0a3e89afa51b45754e964f4",
+            "path": "config/fancymenu/options.txt"
+          }
+        },
+        {
+          "id": "cherry_blossom.json",
+          "name": "cherry_blossom.json",
+          "type": "File",
+          "artifact": {
+            "size": 9349,
+            "url": "https://raw.githubusercontent.com/Lucho07359/Pokequest-Modpack/main/servers/Pokequest-1.21.1/files/config/fancymenu/ui_themes/cherry_blossom.json",
+            "MD5": "90e358ee1c6bbd1d17bbcdad0a504f3d",
+            "path": "config/fancymenu/ui_themes/cherry_blossom.json"
+          }
+        },
+        {
+          "id": "cozy_campfire.json",
+          "name": "cozy_campfire.json",
+          "type": "File",
+          "artifact": {
+            "size": 9347,
+            "url": "https://raw.githubusercontent.com/Lucho07359/Pokequest-Modpack/main/servers/Pokequest-1.21.1/files/config/fancymenu/ui_themes/cozy_campfire.json",
+            "MD5": "02b0cd78a482dbd7ec793e123f4c007b",
+            "path": "config/fancymenu/ui_themes/cozy_campfire.json"
+          }
+        },
+        {
+          "id": "dark.json",
+          "name": "dark.json",
+          "type": "File",
+          "artifact": {
+            "size": 9329,
+            "url": "https://raw.githubusercontent.com/Lucho07359/Pokequest-Modpack/main/servers/Pokequest-1.21.1/files/config/fancymenu/ui_themes/dark.json",
+            "MD5": "3fbee9769009cb3e1b4c52291a3f56e6",
+            "path": "config/fancymenu/ui_themes/dark.json"
+          }
+        },
+        {
+          "id": "dark_high_contrast.json",
+          "name": "dark_high_contrast.json",
+          "type": "File",
+          "artifact": {
+            "size": 9359,
+            "url": "https://raw.githubusercontent.com/Lucho07359/Pokequest-Modpack/main/servers/Pokequest-1.21.1/files/config/fancymenu/ui_themes/dark_high_contrast.json",
+            "MD5": "4b532a7a5c5ecd839e55a3c083c8bca3",
+            "path": "config/fancymenu/ui_themes/dark_high_contrast.json"
+          }
+        },
+        {
+          "id": "light.json",
+          "name": "light.json",
+          "type": "File",
+          "artifact": {
+            "size": 9331,
+            "url": "https://raw.githubusercontent.com/Lucho07359/Pokequest-Modpack/main/servers/Pokequest-1.21.1/files/config/fancymenu/ui_themes/light.json",
+            "MD5": "f3980d6eed1064c36d794d7b1030fd06",
+            "path": "config/fancymenu/ui_themes/light.json"
+          }
+        },
+        {
+          "id": "light_high_contrast.json",
+          "name": "light_high_contrast.json",
+          "type": "File",
+          "artifact": {
+            "size": 9361,
+            "url": "https://raw.githubusercontent.com/Lucho07359/Pokequest-Modpack/main/servers/Pokequest-1.21.1/files/config/fancymenu/ui_themes/light_high_contrast.json",
+            "MD5": "700ff9cd0e95ac2234e0494af729226a",
+            "path": "config/fancymenu/ui_themes/light_high_contrast.json"
+          }
+        },
+        {
+          "id": "pumpkin_soup.json",
+          "name": "pumpkin_soup.json",
+          "type": "File",
+          "artifact": {
+            "size": 9345,
+            "url": "https://raw.githubusercontent.com/Lucho07359/Pokequest-Modpack/main/servers/Pokequest-1.21.1/files/config/fancymenu/ui_themes/pumpkin_soup.json",
+            "MD5": "d322c4bde872420ddeb2eaa124d0f16a",
+            "path": "config/fancymenu/ui_themes/pumpkin_soup.json"
+          }
+        },
+        {
+          "id": "purple_void.json",
+          "name": "purple_void.json",
+          "type": "File",
+          "artifact": {
+            "size": 9343,
+            "url": "https://raw.githubusercontent.com/Lucho07359/Pokequest-Modpack/main/servers/Pokequest-1.21.1/files/config/fancymenu/ui_themes/purple_void.json",
+            "MD5": "79df3b7ab7a74d55e3f5bb70cd996dea",
+            "path": "config/fancymenu/ui_themes/purple_void.json"
+          }
+        },
+        {
+          "id": "spooky_season.json",
+          "name": "spooky_season.json",
+          "type": "File",
+          "artifact": {
+            "size": 9347,
+            "url": "https://raw.githubusercontent.com/Lucho07359/Pokequest-Modpack/main/servers/Pokequest-1.21.1/files/config/fancymenu/ui_themes/spooky_season.json",
+            "MD5": "c45cc6e6bd9c4a296227e764dcf1e953",
+            "path": "config/fancymenu/ui_themes/spooky_season.json"
+          }
+        },
+        {
+          "id": "user_variables.db",
+          "name": "user_variables.db",
+          "type": "File",
+          "artifact": {
+            "size": 23,
+            "url": "https://raw.githubusercontent.com/Lucho07359/Pokequest-Modpack/main/servers/Pokequest-1.21.1/files/config/fancymenu/user_variables.db",
+            "MD5": "458e4f3f673e3fea22fb92bf76fcf912",
+            "path": "config/fancymenu/user_variables.db"
           }
         }
       ]
