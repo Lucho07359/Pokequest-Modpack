@@ -106,6 +106,26 @@
           ]
         },
         {
+          "id": "juuxel.adorn:adorn:6.3.1+1.21.1@jar",
+          "name": "Adorn",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 6035949,
+            "url": "https://raw.githubusercontent.com/Lucho07359/Pokequest-Modpack/main/servers/Pokequest-1.21.1/fabricmods/required/Adorn-6.3.1+1.21.1-fabric.jar",
+            "MD5": "81a59b567efe8631ca8a2b0af0cc3b50"
+          }
+        },
+        {
+          "id": "com.cobblemon.economy:cobblemon-economy:0.0.19@jar",
+          "name": "Cobblemon Economy",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 15238727,
+            "url": "https://raw.githubusercontent.com/Lucho07359/Pokequest-Modpack/main/servers/Pokequest-1.21.1/fabricmods/required/cobblemon-economy-0.0.19.jar",
+            "MD5": "775ba5310e9dda565626d3cbcd39951b"
+          }
+        },
+        {
           "id": "com.cobblemon.mod:cobblemon:1.8.4+1.21.1@jar",
           "name": "Cobblemon",
           "type": "FabricMod",
