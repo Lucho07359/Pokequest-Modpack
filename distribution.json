@@ -156,6 +156,16 @@
           }
         },
         {
+          "id": "net.impactdev:impactor:5.3.3+1.21.1@jar",
+          "name": "Impactor",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 19673137,
+            "url": "https://raw.githubusercontent.com/Lucho07359/Pokequest-Modpack/main/servers/Pokequest-1.21.1/fabricmods/required/Impactor-Fabric-5.3.3+1.21.1.jar",
+            "MD5": "476ed33f04806fadc59d7bc7615faeb9"
+          }
+        },
+        {
           "id": "de.keksuccino:konkrete:1.9.9@jar",
           "name": "Konkrete",
           "type": "FabricMod",
