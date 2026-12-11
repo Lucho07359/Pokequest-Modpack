@@ -1,6 +1,11 @@
 {
   "version": "1.0.0",
   "rss": "",
+  "discord": {
+    "clientId": "1580680582130827366",
+    "smallImageKey": "pokequest-logo",
+    "smallImageText": "Pokequest"
+  },
   "servers": [
     {
       "id": "Pokequest-1.21.1",
@@ -11,8 +16,13 @@
       "address": "localhost:25565",
       "minecraftVersion": "1.21.1",
       "mainServer": true,
-      "autoconnect": false,
-      "modules": [
+"autoconnect": false,
+"discord": {
+  "shortId": "Pokequest",
+  "largeImageKey": "pokequest-logo",
+  "largeImageText": "Explore le monde de Pokequest"
+},
+"modules": [
         {
           "id": "net.fabricmc:fabric-loader:0.20.1",
           "name": "Fabric (fabric-loader)",
